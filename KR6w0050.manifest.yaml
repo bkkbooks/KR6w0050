@@ -18,17 +18,17 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0050_000.yaml, hash: 'sha256:0c81e9e9ff8ed9c193dd153f452b993e3bb5f9c12d99cef8dc3bdca9d9308b4a'}
+  - {seq: 0, filename: KR6w0050_000.yaml, hash: 'sha256:ce977661167f9fbce90460f356e7bb5db3c7e7dbf17d01b8729ef8a06e0a8179'}
   - {seq: 1, filename: KR6w0050_001.yaml, hash: 'sha256:075139f02e51e30f34e915b0b401656d36ea97ca02f7cb910a261c6f5a419bf9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0050_000.markers.yaml, hash: 'sha256:957b19b2a2dddbb7e71d4a4afe853e0480f3e638891aa184652083d22530f267'}
+  - {seq: 0, role: markers, filename: assets/KR6w0050_000.markers.yaml, hash: 'sha256:79e1207ff22f7e3e31a91c3b9ac11177914c1f198c7287dc6810be97f19a2f27'}
   - {seq: 1, role: markers, filename: assets/KR6w0050_001.markers.yaml, hash: 'sha256:54ffd1de1c60a22d0d101b58c3c59f4c8e5a4816fc6a5ef1e5389916a505b301'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6w0050_D_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0050_D_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 覺性序
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0050_D_000-mulu-3
     span:
-    - front
+    - body
     - 151
     - 151
   label: 惠然序
@@ -2794,7 +2794,7 @@ table_of_contents:
   label: 跋
   type: mulu
   level: 1
-hash: sha256:fa58ebb6328a5c944ed0024aee7badb704ec9cef613733b70e1e1cff1774935e
+hash: sha256:9eb53045a1f036b49c1ccc8bbf43cbc725b19a0e756fe61d7499f5cf92dd9305
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

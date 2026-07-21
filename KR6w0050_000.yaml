@@ -1,15 +1,12 @@
 canonical_identifier: bkk:krp/KR6w0050/d/v1/juan/0
 seq: 0
-front:
+body:
   text: 昔孔門曾參孔伋傳道而罕見其書獨孟軻七篇具在著學者講習則知曾子思同道者也吾宗草堂衍派黃龍而語録皆湮沒因閲普語僅載一二而已余莊象骨東山外集今刊靈源茟語之外就以外集編諸梓學者觀東山機用橫放若是况于內集乎觀東山鉗鎚妙密若是况于草堂乎須透乃他中木蛇之毒𩂜便見風下狸奴搏鼠消息時庚寅中秋日前起廢住持黃龍雪村叟覺性書東山和尚以百千三昧置毫端橫變態淂從上佛祖于不傳之妙几有一言一句叢林爭以傳習侍郎曾公謂誦其深蜜伽陀妙天下乃信然矣而其道高一世俯視諸方平居面目嚴冷學者不可乃而親近或遭喝罵而出也此真善知識慈悲慧嘗獲侍其誨藥臨寂之時以其授親刪語録相受尚有偈語書贊不入録者斟酌古今發揚蘊奧禪衲竸編烏焉成馬念欲鏤正廣其傳今始符斯所願亦季子挂劒之義于真正法眼莊不類常流故大惠老人每以東山為稱今信之者咸生敬仰乃知南陽之鐘不待扣而鳴也淳凞戊戍季冬朔日位雷峯比丘惠然敬書
   hash: sha256:7de165ea1df387e574698ba35b814fa8d6141f4e0db49a404a10a7725acf447c
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6w0050_D_000-mulu-1, level: '1'}
   - {type: 序, offset: 0, content: 覺性序, id: KR6w0050_D_000-mulu-2, level: '2'}
   - {type: 序, offset: 151, content: 惠然序, id: KR6w0050_D_000-mulu-3, level: '2'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 雪峰空和尚外集
   edition:
@@ -18,4 +15,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D50/D50n8945.xml
     old_id: D50n8945
-hash: sha256:0c81e9e9ff8ed9c193dd153f452b993e3bb5f9c12d99cef8dc3bdca9d9308b4a
+hash: sha256:ce977661167f9fbce90460f356e7bb5db3c7e7dbf17d01b8729ef8a06e0a8179
